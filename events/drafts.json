@@ -1,1417 +1,6 @@
 {
- "generated": "2026-10-07T13:37:06Z",
+ "generated": "2027-01-02T13:40:04Z",
  "events": [
-  {
-   "id": "news:www-esa-int-esa-multimedia-images-2026-09-galaxies-in-a-cosm",
-   "kind": "news",
-   "title": "Galaxies in a cosmic house of mirrors",
-   "summary": "Image: This NASA/ESA/CSA James Webb Space Telescope Picture of the Month features galaxies in great detail that have been warped and multiplied like they’ve stepped into a house of mirrors. The brilliant golden galaxies…",
-   "start": "2026-09-29T08:00:00Z",
-   "peak": "2026-09-29T08:00:00Z",
-   "end": "2026-10-06T08:00:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "ESA",
-   "sourceUrl": "https://www.esa.int/ESA_Multimedia/Images/2026/09/Galaxies_in_a_cosmic_house_of_mirrors",
-   "sources": [
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/09/Galaxies_in_a_cosmic_house_of_mirrors",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "8a0381c9f79a"
-  },
-  {
-   "id": "news:www-esa-int-science-exploration-human-and-robotic-exploratio",
-   "kind": "news",
-   "title": "Happy New Year on Mars",
-   "summary": "30 September 2026 marks the start of a new year on Mars. At exactly 10:16 CEST/08:16 UTC on Earth, the Red Planet begins a new orbit around our Sun.",
-   "start": "2026-09-30T06:00:00Z",
-   "peak": "2026-09-30T06:00:00Z",
-   "end": "2026-10-07T06:00:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "ESA",
-   "sourceUrl": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Happy_New_Year_on_Mars",
-   "sources": [
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Happy_New_Year_on_Mars",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "899eaa768d5e"
-  },
-  {
-   "id": "news:www-esa-int-science-exploration-space-science-smile-science-",
-   "kind": "news",
-   "title": "Science begins for Smile",
-   "summary": "On 23 September, the European-Chinese Smile mission was declared ready to start revealing how Earth responds to the wind of charged particles from the Sun. This follows a busy in-space commissioning period since the…",
-   "start": "2026-09-30T07:05:00Z",
-   "peak": "2026-09-30T07:05:00Z",
-   "end": "2026-10-07T07:05:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "ESA",
-   "sourceUrl": "https://www.esa.int/Science_Exploration/Space_Science/Smile/Science_begins_for_Smile",
-   "sources": [
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/Science_Exploration/Space_Science/Smile/Science_begins_for_Smile",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "7f631625f48f"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-first-direct-image-of-protopl",
-   "kind": "news",
-   "title": "First Direct Image of Protoplanet Swirling Surrounding Gas",
-   "summary": "The formation and evolution of planets is the driving force behind both where and how we might find life beyond Earth. This complex and lengthy process first begins with a massive ball of gas and dust that swirls until…",
-   "start": "2026-10-01T03:05:35Z",
-   "peak": "2026-10-01T03:05:35Z",
-   "end": "2026-10-08T03:05:35Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/first-direct-image-of-protoplanet-swirling-surrounding-gas",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/first-direct-image-of-protoplanet-swirling-surrounding-gas",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "efe86109cad2"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-mars-north-pole-ice-is-far-cl",
-   "kind": "news",
-   "title": "Mars' North Pole Ice Is Far Cleaner Than Expected",
-   "summary": "The planet Mars is known for its massive dust storms, dust devils, and two large polar ice caps, with its north polar cap being one of the Red Planet’s most striking features. Comprised of water ice, the north polar cap…",
-   "start": "2026-10-01T05:45:19Z",
-   "peak": "2026-10-01T05:45:19Z",
-   "end": "2026-10-08T05:45:19Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/mars-north-pole-ice-is-far-cleaner-than-expected",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/mars-north-pole-ice-is-far-cleaner-than-expected",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "bc7dab96ea6b"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-exercise-keeps-astronaut-hear",
-   "kind": "news",
-   "title": "Exercise Keeps Astronaut Hearts in Fighting Shape for the Journey to Mars",
-   "summary": "Getting a human body to Mars will take a toll on it. NASA and other space agencies have been concerned for years that the 6-9 month travel time to get to the Red Planet could have such a deleterious impact on human…",
-   "start": "2026-10-01T10:09:07Z",
-   "peak": "2026-10-01T10:09:07Z",
-   "end": "2026-10-08T10:09:07Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/exercise-keeps-astronaut-hearts-in-fighting-shape-for-the-journey-to-mars",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/exercise-keeps-astronaut-hearts-in-fighting-shape-for-the-journey-to-mars",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "345a78454ead"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-nasas-hubble-marks-its-200000",
-   "kind": "news",
-   "title": "NASA's Hubble Marks its 200,000th Orbit by Watching Lensed Supernova",
-   "summary": "NASA’s Hubble Space Telescope completed its 200,000th orbit around Earth on Sept. 19th and marked this milestone with observations that could help refine astronomers' measurements of cosmic expansion (aka. the Hubble…",
-   "start": "2026-10-01T20:29:07Z",
-   "peak": "2026-10-01T20:29:07Z",
-   "end": "2026-10-08T20:29:07Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/nasas-hubble-marks-its-200000th-orbit-by-watching-lensed-supernova",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/nasas-hubble-marks-its-200000th-orbit-by-watching-lensed-supernova",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "e7a8b047eb44"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-nasas-first-selection-for-a-n",
-   "kind": "news",
-   "title": "NASA's First Selection for a New Class of Mission: The PRIMA Far-Infrared Telescope",
-   "summary": "NASA announced Wednesday a mission to explore the history and evolution of the universe, PRIMA (PRobe far-Infrared Mission for Astrophysics), is advancing to the next phase of development. This space telescope is the…",
-   "start": "2026-10-01T22:09:16Z",
-   "peak": "2026-10-01T22:09:16Z",
-   "end": "2026-10-08T22:09:16Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/nasas-first-selection-for-a-new-class-of-mission-the-prima-far-infrared-telescope",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/nasas-first-selection-for-a-new-class-of-mission-the-prima-far-infrared-telescope",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "91aa16abde2f"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-asteroid-bennu-has-an-identit",
-   "kind": "news",
-   "title": "Asteroid Bennu Has an Identity Crisis, and Jupiter Might Be to Blame",
-   "summary": "Asteroid sample return missions have brought well preserved samples of the early solar system (that hadn’t been roasted in a fireball) back to Earth for the first time. But those samples, like the OSIRIS-REx sample from…",
-   "start": "2026-10-02T10:00:00Z",
-   "peak": "2026-10-02T10:00:00Z",
-   "end": "2026-10-09T10:00:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/asteroid-bennu-has-an-identity-crisis-and-jupiter-might-be-to-blame",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/asteroid-bennu-has-an-identity-crisis-and-jupiter-might-be-to-blame",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "c365e916b83d"
-  },
-  {
-   "id": "news:earthsky-org-space-earthlike-planet-with-2-stars-70-ophiuchi",
-   "kind": "news",
-   "title": "Could an Earthlike planet with 2 stars be nearby?",
-   "summary": "A new astronomical model has found that an Earthlike planet could have a stable and potentially habitable orbit around a star in a nearby 2-star system. The post Could an Earthlike planet with 2 stars be nearby? first…",
-   "start": "2026-10-02T11:12:52Z",
-   "peak": "2026-10-02T11:12:52Z",
-   "end": "2026-10-09T11:12:52Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/space/earthlike-planet-with-2-stars-70-ophiuchi/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/space/earthlike-planet-with-2-stars-70-ophiuchi/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "aa09c4d1d312"
-  },
-  {
-   "id": "news:earthsky-org-space-alien-radio-signal-k2-155-d-fast-seti",
-   "kind": "news",
-   "title": "Is this an alien radio signal from a super-Earth exoplanet?",
-   "summary": "Did China's FAST radio telescope detect an alien radio signal coming from the super-Earth exoplanet K2-155 d? Probably not. The post Is this an alien radio signal from a super-Earth exoplanet? first appeared on EarthSky…",
-   "start": "2026-10-02T11:19:32Z",
-   "peak": "2026-10-02T11:19:32Z",
-   "end": "2026-10-09T11:19:32Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/space/alien-radio-signal-k2-155-d-fast-seti/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/space/alien-radio-signal-k2-155-d-fast-seti/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "2d406bc9cc2e"
-  },
-  {
-   "id": "news:earthsky-org-astronomy-essentials-saturn-at-opposition-close",
-   "kind": "news",
-   "title": "We fly between the sun and Saturn. At opposition today",
-   "summary": "Don't miss Saturn at opposition on and around the night of October 4, 2026. That's when our planet Earth passes between the sun and Saturn. The post We fly between the sun and Saturn. At opposition today first appeared…",
-   "start": "2026-10-04T11:49:00Z",
-   "peak": "2026-10-04T11:49:00Z",
-   "end": "2026-10-11T11:49:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/astronomy-essentials/saturn-at-opposition-closest-brightest-best/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/astronomy-essentials/saturn-at-opposition-closest-brightest-best/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "6880ce696816"
-  },
-  {
-   "id": "news:www-nasa-gov-general-mapping-the-gaps-in-nasas-return-to-the",
-   "kind": "news",
-   "title": "Mapping the Gaps in NASA’s Return to the Moon, featuring Richard Spolzino",
-   "summary": "“I want to be able to look at a rocket launch and say, ‘I touched a piece of this.’” That’s how Richard Spolzino describes the thing he’s chasing. Not a title, not a specific mission, not even NASA itself, just the…",
-   "start": "2026-10-04T19:10:59Z",
-   "peak": "2026-10-04T19:10:59Z",
-   "end": "2026-10-11T19:10:59Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://www.nasa.gov/general/mapping-the-gaps-in-nasas-return-to-the-moon-featuring-richard-spolzino/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://www.nasa.gov/general/mapping-the-gaps-in-nasas-return-to-the-moon-featuring-richard-spolzino/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "dc6aa3bab619"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-xrism-makes-first-ever-detect",
-   "kind": "news",
-   "title": "XRISM Makes First-Ever Detection of a Pulsar Feeding from a Companion's Stellar \"Wind\"",
-   "summary": "Using data from the Japan-led XRISM observatory, astronomers have directly observed a giant star’s stellar wind captured by its compact companion (triggering X-ray flares) for the first time.",
-   "start": "2026-10-04T21:54:36Z",
-   "peak": "2026-10-04T21:54:36Z",
-   "end": "2026-10-11T21:54:36Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/xrism-makes-first-ever-detection-of-a-pulsar-feeding-from-a-companions-stellar-wind",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/xrism-makes-first-ever-detection-of-a-pulsar-feeding-from-a-companions-stellar-wind",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "5793bd36da92"
-  },
-  {
-   "id": "news:science-nasa-gov-earth-earth-observatory-moon-like-madagasca",
-   "kind": "news",
-   "title": "Moon-Like Madagascar",
-   "summary": "A bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the country’s south.",
-   "start": "2026-10-05T04:01:00Z",
-   "peak": "2026-10-05T04:01:00Z",
-   "end": "2026-10-12T04:01:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/earth/earth-observatory/moon-like-madagascar/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "ef6e9a850fc9"
-  },
-  {
-   "id": "news:science-nasa-gov-image-article-apod-2026-october-5-m104-the-",
-   "kind": "news",
-   "title": "APOD: 2026 October 5 – M104: The Sombrero Galaxy’s Tidal Streams",
-   "summary": "APOD Science APOD APOD: 2026 October 5 – M104:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-   "start": "2026-10-05T04:05:00Z",
-   "peak": "2026-10-05T04:05:00Z",
-   "end": "2026-10-12T04:05:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-october-5-m104-the-sombrero-galaxys-tidal-streams/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/image-article/apod-2026-october-5-m104-the-sombrero-galaxys-tidal-streams/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "658a9e64d499"
-  },
-  {
-   "id": "news:apod-2026-10-05",
-   "kind": "news",
-   "title": "Picture of the day: NASA Science",
-   "summary": "A deep image of the Sombrero galaxy reveals surprises. M104 is named the Sombrero galaxy because, on shorter exposures, it looks like a hat. A key defining feature of this huge galaxy is a dark brim of dust that circles the disk galaxy's center. A much longer… Image: NASA APOD.",
-   "start": "2026-10-05T12:00:00Z",
-   "peak": "2026-10-05T12:00:00Z",
-   "end": "2026-10-08T12:00:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA APOD",
-   "sourceUrl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-   "sources": [
-    {
-     "name": "NASA APOD",
-     "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.9,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-05T20:51:53Z",
-   "contentHash": "6cb41347d197"
-  },
-  {
-   "id": "news:science-nasa-gov-missions-hubble-suspected-second-generation",
-   "kind": "news",
-   "title": "Suspected Second-generation Planet Solves NASA Hubble Cold Case",
-   "summary": "New analysis of archival Hubble data points to the possibility of “dead” white dwarf stars hosting second-generation planetary systems.",
-   "start": "2026-10-05T15:00:35Z",
-   "peak": "2026-10-05T15:00:35Z",
-   "end": "2026-10-12T15:00:35Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-nasa-hubble-cold-case/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/missions/hubble/suspected-second-generation-planet-solves-nasa-hubble-cold-case/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-05T20:51:52Z",
-   "contentHash": "b29c6eeebbfe"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-chandra-x-ray-observatory-dro",
-   "kind": "news",
-   "title": "Chandra X-ray Observatory Drops New View of our Galaxy’s Unruly Centre",
-   "summary": "The core of the Milky Way is a dense, active, messy region, dominated by a supermassive black hole called Sagittarius A* (Sgr A*) hiding at the heart of the galaxy. But Sgr A* is only a supporting actor in this stunning…",
-   "start": "2026-10-05T15:52:00Z",
-   "peak": "2026-10-05T15:52:00Z",
-   "end": "2026-10-12T15:52:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/chandra-x-ray-observatory-drops-new-view-of-our-galaxys-unruly-centre",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/chandra-x-ray-observatory-drops-new-view-of-our-galaxys-unruly-centre",
-     "fetched": "2026-10-05T20:49:06Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:06Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "fb585a31a524"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-new-simulations-connect-the-f",
-   "kind": "news",
-   "title": "New Simulations Connect the First Galaxies to the Universe We See Today",
-   "summary": "In a recent study, researchers at the international MEGATRON project used some of the most detailed simulations of the early Universe to investigate how the first stars and galaxies formed.",
-   "start": "2026-10-05T22:33:00Z",
-   "peak": "2026-10-05T22:33:00Z",
-   "end": "2026-10-12T22:33:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/new-simulations-connect-the-first-stars-to-cosmic-fingerprints-still-visible-today",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/new-simulations-connect-the-first-stars-to-cosmic-fingerprints-still-visible-today",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "9a1ac76a312b"
-  },
-  {
-   "id": "news:science-nasa-gov-image-article-apod-2026-october-6-a-complet",
-   "kind": "news",
-   "title": "APOD: 2026 October 6 – A Complete Auroral Oval from SMILE",
-   "summary": "APODScienceAPODAPOD: 2026 October 6 – A…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
-   "start": "2026-10-06T04:05:00Z",
-   "peak": "2026-10-06T04:05:00Z",
-   "end": "2026-10-13T04:05:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-october-6-a-complete-auroral-oval-from-smile/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/image-article/apod-2026-october-6-a-complete-auroral-oval-from-smile/",
-     "fetched": "2026-10-07T13:36:56Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
-   "contentHash": "1bc890183526"
-  },
-  {
-   "id": "news:earthsky-org-astronomy-essentials-flashing-star-autumn-capel",
-   "kind": "news",
-   "title": "Flashing star in autumn? Here are 3 candidates",
-   "summary": "Flashing star in October? Discover 3 bright stars that shimmer in red, green and other colors, and find out why they put on this dazzling show. The post Flashing star in autumn? Here are 3 candidates first appeared on…",
-   "start": "2026-10-06T08:55:56Z",
-   "peak": "2026-10-06T08:55:56Z",
-   "end": "2026-10-13T08:55:56Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/astronomy-essentials/flashing-star-autumn-capella-arcturus-sirius/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/astronomy-essentials/flashing-star-autumn-capella-arcturus-sirius/",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "71702b0a9f59"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-a-buried-volcano-on-the-moon-",
-   "kind": "news",
-   "title": "A Buried Volcano on the Moon Hints At An Ancient Lunar Dynamo",
-   "summary": "Scientists know for certain the moon doesn’t currently have a magnetosphere. But they’ve been debating for decades about whether it ever did. Data from both Apollo samples and orbital scientific instruments have proven…",
-   "start": "2026-10-06T10:12:28Z",
-   "peak": "2026-10-06T10:12:28Z",
-   "end": "2026-10-13T10:12:28Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/a-buried-volcano-on-the-moon-hints-at-an-ancient-lunar-dynamo",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/a-buried-volcano-on-the-moon-hints-at-an-ancient-lunar-dynamo",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "72e8f74fde5e"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-to-keep-gps-constellations-fr",
-   "kind": "news",
-   "title": "To Keep GPS Constellations From Drifting, Look To The Moon",
-   "summary": "Global Positioning Systems are a key feature in everyday life for much of the world’s population. Whether it’s ensuring a ship delivers its goods safely, or you’re able to avoid a road closure on your commute home, GPS…",
-   "start": "2026-10-06T11:09:32Z",
-   "peak": "2026-10-06T11:09:32Z",
-   "end": "2026-10-13T11:09:32Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/to-keep-gps-constellations-from-drifting-look-to-the-moon",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/to-keep-gps-constellations-from-drifting-look-to-the-moon",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "9e8b929214da"
-  },
-  {
-   "id": "news:earthsky-org-space-most-bizarre-moons-solar-system",
-   "kind": "news",
-   "title": "Solar system’s most bizarre moons! Take the tour",
-   "summary": "The solar system’s most bizarre moons reveal active, complex worlds that continue to surprise scientists. Are any of them harboring life? The post Solar system’s most bizarre moons! Take the tour first appeared on…",
-   "start": "2026-10-06T11:30:32Z",
-   "peak": "2026-10-06T11:30:32Z",
-   "end": "2026-10-13T11:30:32Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/space/most-bizarre-moons-solar-system/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/space/most-bizarre-moons-solar-system/",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "4e71b25b4133"
-  },
-  {
-   "id": "news:science-nasa-gov-missions-webb-nasas-webb-captures-commotion",
-   "kind": "news",
-   "title": "NASA’s Webb Captures Commotion From Nebula’s Stellar Jets",
-   "summary": "A cauldron of cosmic creation is being revealed in a new image from NASA’s James Webb Space Telescope. Webb has unveiled numerous stars formerly hidden by clouds of dust in a stellar nursery known as NGC 7129, which…",
-   "start": "2026-10-06T13:00:00Z",
-   "peak": "2026-10-06T13:00:00Z",
-   "end": "2026-10-13T13:00:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/missions/webb/nasas-webb-captures-commotion-from-nebulas-stellar-jets/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/missions/webb/nasas-webb-captures-commotion-from-nebulas-stellar-jets/",
-     "fetched": "2026-10-07T13:36:56Z"
-    },
-    {
-     "name": "ESA",
-     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/Webb_captures_commotion_from_nebula_s_stellar_jets",
-     "fetched": "2026-10-07T13:36:57Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:57Z",
-   "contentHash": "728c6fd4b520"
-  },
-  {
-   "id": "news:www-nasa-gov-image-article-astronomers-solve-cosmic-cold-cas",
-   "kind": "news",
-   "title": "Astronomers Solve Cosmic Cold Case with NASA Hubble Data",
-   "summary": "Diligent sleuthing by astronomers uncovered a surprising chemical clue that indicates the white dwarf star HS 0209+0832 may host a second-generation planet. This artist’s concept released on Oct. 5, 2026, depicts that…",
-   "start": "2026-10-06T16:09:13Z",
-   "peak": "2026-10-06T16:09:13Z",
-   "end": "2026-10-13T16:09:13Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://www.nasa.gov/image-article/astronomers-solve-cosmic-cold-case-with-nasa-hubble-data/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://www.nasa.gov/image-article/astronomers-solve-cosmic-cold-case-with-nasa-hubble-data/",
-     "fetched": "2026-10-07T13:36:56Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
-   "contentHash": "75fae6992e0c"
-  },
-  {
-   "id": "news:www-nasa-gov-directorates-stmd-prizes-challenges-crowdsourci",
-   "kind": "news",
-   "title": "Lunar Grounding Challenge",
-   "summary": "As an astronaut traverses the lunar South Pole, tribocharging from walking on the lunar surface and plasma charging from the ambient plasma generate electric charge on the spacesuit. This problem is severely compounded…",
-   "start": "2026-10-06T18:22:24Z",
-   "peak": "2026-10-06T18:22:24Z",
-   "end": "2026-10-13T18:22:24Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/",
-     "fetched": "2026-10-07T13:36:56Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
-   "contentHash": "2c1f6d16ff50"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-galaxy-evolution-can-be-affec",
-   "kind": "news",
-   "title": "Galaxy Evolution Can be Affected by Black Hole Jets",
-   "summary": "In recent decades, astronomers have found evidence that supermassive black holes can really mess with their galaxies' evolution. They gobble up material intended for star formation, quenching the birth of stars.…",
-   "start": "2026-10-07T01:25:41Z",
-   "peak": "2026-10-07T01:25:41Z",
-   "end": "2026-10-14T01:25:41Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/galaxy-evolution-can-be-affected-by-black-hole-jets",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/galaxy-evolution-can-be-affected-by-black-hole-jets",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "b1a2fe81f89d"
-  },
-  {
-   "id": "news:science-nasa-gov-image-article-apod-2026-october-7-supernova",
-   "kind": "news",
-   "title": "APOD: 2026 October 7 – Supernova Remnant Pa 30",
-   "summary": "APOD Science APOD APOD: 2026 October 7 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
-   "start": "2026-10-07T04:05:00Z",
-   "peak": "2026-10-07T04:05:00Z",
-   "end": "2026-10-14T04:05:00Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "NASA",
-   "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-october-7-supernova-remnant-pa-30/",
-   "sources": [
-    {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/image-article/apod-2026-october-7-supernova-remnant-pa-30/",
-     "fetched": "2026-10-07T13:36:56Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
-   "contentHash": "08db9fcbdf8a"
-  },
-  {
-   "id": "news:earthsky-org-tonight-cassiopeia-the-queen-also-points-to-and",
-   "kind": "news",
-   "title": "Find the Andromeda Galaxy using Cassiopeia",
-   "summary": "Leave the city behind this weekend and go galaxy-hunting! Cassiopeia - one of the easiest constellations to identify - points the way to the Andromeda Galaxy. The post Find the Andromeda Galaxy using Cassiopeia first…",
-   "start": "2026-10-07T08:01:01Z",
-   "peak": "2026-10-07T08:01:01Z",
-   "end": "2026-10-14T08:01:01Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/tonight/cassiopeia-the-queen-also-points-to-andromeda-galaxy/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/tonight/cassiopeia-the-queen-also-points-to-andromeda-galaxy/",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "approved",
-   "review": {
-    "by": "human",
-    "at": "2026-10-07T13:39:50Z",
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "dcfdee1be5f8"
-  },
-  {
-   "id": "news:earthsky-org-sun-sun-news-activity-solar-flare-cme-aurora-up",
-   "kind": "news",
-   "title": "Sun news: Sun-stuff headed our way, auroras to come?",
-   "summary": "Sun news, October 7, 2026: Sun-stuff from yesterday's M flares is heading to Earth. It's due to arrive on October 9, and could trigger auroras. The post Sun news: Sun-stuff headed our way, auroras to come? first…",
-   "start": "2026-10-07T09:00:53Z",
-   "peak": "2026-10-07T09:00:53Z",
-   "end": "2026-10-14T09:00:53Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "556a269c4f91"
-  },
-  {
-   "id": "news:earthsky-org-todays-image-moon-and-jupiter-pics-oct-6-2026",
-   "kind": "news",
-   "title": "Moon and Jupiter pics here! A cosmic hide-and-seek",
-   "summary": "On Tuesday morning, the moon slid in front of Jupiter, blocking it from view. Our EarthSky community shared their moon and Jupiter pics. The post Moon and Jupiter pics here! A cosmic hide-and-seek first appeared on…",
-   "start": "2026-10-07T10:55:34Z",
-   "peak": "2026-10-07T10:55:34Z",
-   "end": "2026-10-14T10:55:34Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/todays-image/moon-and-jupiter-pics-oct-6-2026/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/todays-image/moon-and-jupiter-pics-oct-6-2026/",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "810c6b6bc3c8"
-  },
-  {
-   "id": "news:www-universetoday-com-articles-thousands-of-black-holes-coul",
-   "kind": "news",
-   "title": "Thousands of Black Holes Could Be Lurking in Our Backyard—and You Can Help Find Them",
-   "summary": "According to stellar evolution models, there should be hundreds of millions of black holes floating around in our galaxy. But so far we’ve only found 70. That’s in large part because they are so hard to find, but a…",
-   "start": "2026-10-07T11:10:32Z",
-   "peak": "2026-10-07T11:10:32Z",
-   "end": "2026-10-14T11:10:32Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "Universe Today",
-   "sourceUrl": "https://www.universetoday.com/articles/thousands-of-black-holes-could-be-lurking-in-our-backyardand-you-can-help-find-them",
-   "sources": [
-    {
-     "name": "Universe Today",
-     "url": "https://www.universetoday.com/articles/thousands-of-black-holes-could-be-lurking-in-our-backyardand-you-can-help-find-them",
-     "fetched": "2026-10-07T13:36:58Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "draft",
-   "review": {
-    "by": null,
-    "at": null,
-    "note": null
-   },
-   "firstSeen": "2026-10-07T13:36:58Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "04ca42be0550"
-  },
-  {
-   "id": "news:earthsky-org-astronomy-essentials-visible-planets-tonight-ma",
-   "kind": "news",
-   "title": "Visible planets and night sky guide for October",
-   "summary": "Visible planets and night sky guide. Tomorrow morning, look for the thin crescent moon close to the horizon, with Jupiter and the star Regulus nearby. The post Visible planets and night sky guide for October first…",
-   "start": "2026-10-07T12:00:08Z",
-   "peak": "2026-10-07T12:00:08Z",
-   "end": "2026-10-14T12:00:08Z",
-   "dateOnly": false,
-   "needsDark": false,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "EarthSky",
-   "sourceUrl": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
-   "sources": [
-    {
-     "name": "EarthSky",
-     "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/",
-     "fetched": "2026-10-05T20:49:05Z"
-    }
-   ],
-   "confidence": 0.7,
-   "status": "approved",
-   "review": {
-    "by": "human",
-    "at": "2026-10-07T13:39:50Z",
-    "note": null
-   },
-   "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:58Z",
-   "contentHash": "f74e662d7cae"
-  },
-  {
-   "id": "shower:DRA:2026",
-   "kind": "meteorShower",
-   "title": "Draconids peak",
-   "summary": "Up to 10 an hour under a perfect dark sky, fewer in practice. Debris from comet 21P/Giacobini-Zinner, hitting the atmosphere at 20 km/s. Best after midnight when the radiant is high.",
-   "start": "2026-10-06T00:00:00Z",
-   "peak": "2026-10-08T12:00:00Z",
-   "end": "2026-10-10T23:59:00Z",
-   "dateOnly": true,
-   "needsDark": true,
-   "instrument": "nakedEye",
-   "radiantRaDeg": 262,
-   "radiantDecDeg": 54,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "static (IAU MDC)",
-   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-   "sources": [
-    {
-     "name": "static (IAU MDC)",
-     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-     "fetched": "2026-10-05T20:49:03Z"
-    }
-   ],
-   "confidence": 0.9,
-   "status": "approved",
-   "review": {
-    "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
-    "note": "auto-approved"
-   },
-   "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
-   "contentHash": "b482c3ff64d5"
-  },
-  {
-   "id": "aurora:2026-10-09",
-   "kind": "aurora",
-   "title": "Aurora forecast: Kp 6 (G2)",
-   "summary": "NOAA forecasts a geomagnetic storm peaking around 09:00 UTC. Aurora possible from about 55° latitude and poleward (Scotland, Scandinavia, Canada). Look north from a dark spot after dusk; a phone camera on night mode sees it before your eyes do.",
-   "start": "2026-10-09T06:00:00Z",
-   "peak": "2026-10-09T09:00:00Z",
-   "end": "2026-10-09T15:00:00Z",
-   "dateOnly": false,
-   "needsDark": true,
-   "instrument": "nakedEye",
-   "radiantRaDeg": null,
-   "radiantDecDeg": null,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [
-    "sun"
-   ],
-   "sourceName": "NOAA SWPC",
-   "sourceUrl": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-   "sources": [
-    {
-     "name": "NOAA SWPC",
-     "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
-     "fetched": "2026-10-07T13:36:56Z"
-    }
-   ],
-   "confidence": 0.95,
-   "status": "approved",
-   "review": {
-    "by": "pipeline",
-    "at": "2026-10-07T13:36:56Z",
-    "note": "auto-approved"
-   },
-   "firstSeen": "2026-10-07T13:36:56Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
-   "contentHash": "175016ca9440"
-  },
-  {
-   "id": "shower:STA:2026",
-   "kind": "meteorShower",
-   "title": "Southern Taurids peak",
-   "summary": "Up to 5 an hour under a perfect dark sky, fewer in practice. Debris from comet 2P/Encke, hitting the atmosphere at 27 km/s. Best after midnight when the radiant is high.",
-   "start": "2026-09-10T00:00:00Z",
-   "peak": "2026-10-10T12:00:00Z",
-   "end": "2026-11-20T23:59:00Z",
-   "dateOnly": true,
-   "needsDark": true,
-   "instrument": "nakedEye",
-   "radiantRaDeg": 32,
-   "radiantDecDeg": 9,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "static (IAU MDC)",
-   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-   "sources": [
-    {
-     "name": "static (IAU MDC)",
-     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-     "fetched": "2026-10-05T20:49:03Z"
-    }
-   ],
-   "confidence": 0.9,
-   "status": "approved",
-   "review": {
-    "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
-    "note": "auto-approved"
-   },
-   "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
-   "contentHash": "6bdbdd23bb00"
-  },
-  {
-   "id": "shower:ORI:2026",
-   "kind": "meteorShower",
-   "title": "Orionids peak",
-   "summary": "Up to 20 an hour under a perfect dark sky, fewer in practice. Debris from Halley's comet, hitting the atmosphere at 66 km/s. Best after midnight when the radiant is high.",
-   "start": "2026-10-02T00:00:00Z",
-   "peak": "2026-10-21T12:00:00Z",
-   "end": "2026-11-07T23:59:00Z",
-   "dateOnly": true,
-   "needsDark": true,
-   "instrument": "nakedEye",
-   "radiantRaDeg": 95,
-   "radiantDecDeg": 16,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "static (IAU MDC)",
-   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-   "sources": [
-    {
-     "name": "static (IAU MDC)",
-     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-     "fetched": "2026-10-05T20:49:03Z"
-    }
-   ],
-   "confidence": 0.9,
-   "status": "approved",
-   "review": {
-    "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
-    "note": "auto-approved"
-   },
-   "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
-   "contentHash": "e68ff3957da2"
-  },
   {
    "id": "shower:NTA:2026",
    "kind": "meteorShower",
@@ -1438,51 +27,15 @@
     }
    ],
    "confidence": 0.9,
-   "status": "approved",
+   "status": "expired",
    "review": {
     "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
+    "at": "2027-01-02T13:40:04Z",
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
    "lastSeen": "2026-10-07T13:36:55Z",
    "contentHash": "01f4ab53992c"
-  },
-  {
-   "id": "shower:LEO:2026",
-   "kind": "meteorShower",
-   "title": "Leonids peak",
-   "summary": "Up to 10 an hour under a perfect dark sky, fewer in practice. Debris from comet 55P/Tempel-Tuttle, hitting the atmosphere at 71 km/s. Best after midnight when the radiant is high.",
-   "start": "2026-11-06T00:00:00Z",
-   "peak": "2026-11-17T12:00:00Z",
-   "end": "2026-11-30T23:59:00Z",
-   "dateOnly": true,
-   "needsDark": true,
-   "instrument": "nakedEye",
-   "radiantRaDeg": 152,
-   "radiantDecDeg": 22,
-   "magnitude": null,
-   "targetId": null,
-   "bodyIds": [],
-   "sourceName": "static (IAU MDC)",
-   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-   "sources": [
-    {
-     "name": "static (IAU MDC)",
-     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
-     "fetched": "2026-10-05T20:49:03Z"
-    }
-   ],
-   "confidence": 0.9,
-   "status": "approved",
-   "review": {
-    "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
-    "note": "auto-approved"
-   },
-   "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
-   "contentHash": "789d770e89e8"
   },
   {
    "id": "shower:GEM:2026",
@@ -1510,10 +63,10 @@
     }
    ],
    "confidence": 0.9,
-   "status": "approved",
+   "status": "expired",
    "review": {
     "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
+    "at": "2027-01-02T13:40:04Z",
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
@@ -1546,15 +99,519 @@
     }
    ],
    "confidence": 0.9,
-   "status": "approved",
+   "status": "expired",
    "review": {
     "by": "pipeline",
-    "at": "2026-10-05T20:49:03Z",
+    "at": "2027-01-02T13:40:04Z",
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
    "lastSeen": "2026-10-07T13:36:55Z",
    "contentHash": "7be2a3a29f9b"
+  },
+  {
+   "id": "news:earthsky-org-space-top-10-stories-of-2026",
+   "kind": "news",
+   "title": "EarthSky’s top 10 stories of 2026: Mars jellyfish, mini-moon, more!",
+   "summary": "Here are our top 10 stories of 2026. Check out a jellyfish on Mars, meet Earth's new mini-moon, watch an elephant calf reunion and more. The post EarthSky’s top 10 stories of 2026: Mars jellyfish, mini-moon, more! first…",
+   "start": "2026-12-31T11:15:00Z",
+   "peak": "2026-12-31T11:15:00Z",
+   "end": "2027-01-07T11:15:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "EarthSky",
+   "sourceUrl": "https://earthsky.org/space/top-10-stories-of-2026/",
+   "sources": [
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/space/top-10-stories-of-2026/",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "7bf428597ff0"
+  },
+  {
+   "id": "news:earthsky-org-astronomy-essentials-star-sirius-torchbearer-of",
+   "kind": "news",
+   "title": "New Year’s Star Sirius: Ring in 2027 with our brightest star!",
+   "summary": "Entertain your friends on New Year's Eve by showing them Sirius, the New Year's Star, and the bright planets Jupiter and Mars nearby. The post New Year’s Star Sirius: Ring in 2027 with our brightest star! first appeared…",
+   "start": "2026-12-31T11:20:00Z",
+   "peak": "2026-12-31T11:20:00Z",
+   "end": "2027-01-07T11:20:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "EarthSky",
+   "sourceUrl": "https://earthsky.org/astronomy-essentials/star-sirius-torchbearer-of-the-new-year/",
+   "sources": [
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/astronomy-essentials/star-sirius-torchbearer-of-the-new-year/",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "41ed29537bec"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-nasa-just-funded-a-self-refil",
+   "kind": "news",
+   "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+   "summary": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll…",
+   "start": "2026-12-31T12:35:38Z",
+   "peak": "2026-12-31T12:35:38Z",
+   "end": "2027-01-07T12:35:38Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "7a948317ba25"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-the-quadrantid-meteors-earth-",
+   "kind": "news",
+   "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+   "summary": "You almost couldn’t ask for a better start for skywatching in 2027. The very first weekend of the year kicks off with multiple astronomical events, including Venus at its finest, Earth at perihelion, and a peak for the…",
+   "start": "2026-12-31T13:59:54Z",
+   "peak": "2026-12-31T13:59:54Z",
+   "end": "2027-01-07T13:59:54Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "ef5ddbc20416"
+  },
+  {
+   "id": "news:science-nasa-gov-solar-system-skywatching-skywatching-tips-w",
+   "kind": "news",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching…",
+   "start": "2026-12-31T17:00:05Z",
+   "peak": "2026-12-31T17:00:05Z",
+   "end": "2027-01-07T17:00:05Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "NASA",
+   "sourceUrl": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "fetched": "2027-01-02T13:39:57Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:57Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
+   "contentHash": "dca06d00e7e3"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-nasas-maggie-mission-enters-p",
+   "kind": "news",
+   "title": "NASA's MAGGIE Mission Enters Phase II Development",
+   "summary": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+   "start": "2026-12-31T22:00:34Z",
+   "peak": "2026-12-31T22:00:34Z",
+   "end": "2027-01-07T22:00:34Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "db0f4833a985"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-curiosity-hits-5112-sols-brea",
+   "kind": "news",
+   "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+   "summary": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient…",
+   "start": "2027-01-01T00:14:58Z",
+   "peak": "2027-01-01T00:14:58Z",
+   "end": "2027-01-08T00:14:58Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "53dda9ddceaf"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-voyager-1-sends-science-data-",
+   "kind": "news",
+   "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+   "summary": "NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system…",
+   "start": "2027-01-01T02:09:22Z",
+   "peak": "2027-01-01T02:09:22Z",
+   "end": "2027-01-08T02:09:22Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "a5d1688f6ccc"
+  },
+  {
+   "id": "news:science-nasa-gov-image-article-apod-2027-january-1-an-atlas-",
+   "kind": "news",
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or…",
+   "start": "2027-01-01T05:05:00Z",
+   "peak": "2027-01-01T05:05:00Z",
+   "end": "2027-01-08T05:05:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "NASA",
+   "sourceUrl": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+     "fetched": "2027-01-02T13:39:57Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:57Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
+   "contentHash": "78bfbfebe06e"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-why-we-still-cant-agree-if-we",
+   "kind": "news",
+   "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+   "summary": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the…",
+   "start": "2027-01-01T15:49:15Z",
+   "peak": "2027-01-01T15:49:15Z",
+   "end": "2027-01-08T15:49:15Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "1b7f4faeaa96"
+  },
+  {
+   "id": "news:earthsky-org-tonight-best-stargazing-of-2027-top-events",
+   "kind": "news",
+   "title": "Stargazing in 2027: Top 13 events not to miss",
+   "summary": "It's time to mark your calendars for the best stargazing of 2027! Get the best planetary matchups, lunar events and more here. The post Stargazing in 2027: Top 13 events not to miss first appeared on EarthSky .",
+   "start": "2027-01-01T18:00:00Z",
+   "peak": "2027-01-01T18:00:00Z",
+   "end": "2027-01-08T18:00:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "EarthSky",
+   "sourceUrl": "https://earthsky.org/tonight/best-stargazing-of-2027-top-events/",
+   "sources": [
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/tonight/best-stargazing-of-2027-top-events/",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "501f0e35cb25"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-a-hot-active-star-is-sucking-",
+   "kind": "news",
+   "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+   "summary": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as…",
+   "start": "2027-01-01T21:17:52Z",
+   "peak": "2027-01-01T21:17:52Z",
+   "end": "2027-01-08T21:17:52Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "064e579fd93b"
+  },
+  {
+   "id": "news:www-universetoday-com-articles-5-survival-strategies-for-lif",
+   "kind": "news",
+   "title": "5 Survival Strategies for Life on Mars",
+   "summary": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those…",
+   "start": "2027-01-01T21:37:00Z",
+   "peak": "2027-01-01T21:37:00Z",
+   "end": "2027-01-08T21:37:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "Universe Today",
+   "sourceUrl": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+   "sources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "62deee57e058"
+  },
+  {
+   "id": "news:earthsky-org-space-this-date-in-science-luna-1-spacecraft-he",
+   "kind": "news",
+   "title": "Luna 1, 1st to escape Earth’s gravity and head moonward",
+   "summary": "On January 2, 1959, the Luna 1 spacecraft broke free of Earth's gravity, heading toward the moon. It was the first spacecraft to sweep past the moon. The post Luna 1, 1st to escape Earth’s gravity and head moonward…",
+   "start": "2027-01-02T12:00:00Z",
+   "peak": "2027-01-02T12:00:00Z",
+   "end": "2027-01-09T12:00:00Z",
+   "dateOnly": false,
+   "needsDark": false,
+   "instrument": "nakedEye",
+   "radiantRaDeg": null,
+   "radiantDecDeg": null,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "EarthSky",
+   "sourceUrl": "https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/",
+   "sources": [
+    {
+     "name": "EarthSky",
+     "url": "https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/",
+     "fetched": "2027-01-02T13:39:58Z"
+    }
+   ],
+   "confidence": 0.7,
+   "status": "draft",
+   "review": {
+    "by": null,
+    "at": null,
+    "note": null
+   },
+   "firstSeen": "2027-01-02T13:39:58Z",
+   "lastSeen": "2027-01-02T13:39:58Z",
+   "contentHash": "5da11ae99b63"
   },
   {
    "id": "shower:QUA:2027",
@@ -1589,7 +646,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "f5c698cc5125"
   },
   {
@@ -1627,7 +684,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "b955c261ae1a"
   },
   {
@@ -1663,7 +720,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "ff23e04dffc1"
   },
   {
@@ -1699,7 +756,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "15124d6969a0"
   },
   {
@@ -1735,7 +792,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "e42f01f40700"
   },
   {
@@ -1773,7 +830,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "e510e93abc91"
   },
   {
@@ -1809,7 +866,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "b758b78a7d30"
   },
   {
@@ -1845,7 +902,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "6362677ace10"
   },
   {
@@ -1881,7 +938,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "e14453b278c6"
   },
   {
@@ -1917,7 +974,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "0d4a18dd46c6"
   },
   {
@@ -1953,7 +1010,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "cb0e9ce3256c"
   },
   {
@@ -1989,7 +1046,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "656d99906122"
   },
   {
@@ -2025,7 +1082,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "0ff17d7468a4"
   },
   {
@@ -2061,8 +1118,44 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:03Z",
-   "lastSeen": "2026-10-07T13:36:55Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
    "contentHash": "e1995c7b2db8"
+  },
+  {
+   "id": "shower:QUA:2028",
+   "kind": "meteorShower",
+   "title": "Quadrantids peak",
+   "summary": "Up to 110 an hour under a perfect dark sky, fewer in practice. Debris from asteroid 2003 EH1, hitting the atmosphere at 41 km/s. Best after midnight when the radiant is high.",
+   "start": "2027-12-28T00:00:00Z",
+   "peak": "2028-01-03T12:00:00Z",
+   "end": "2028-01-12T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 230,
+   "radiantDecDeg": 49,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "d2b8897a19b9"
   },
   {
    "id": "eclipse:partial-lunar:2028-01-12",
@@ -2099,7 +1192,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "7acabe372ada"
   },
   {
@@ -2137,8 +1230,80 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "8e578eac1244"
+  },
+  {
+   "id": "shower:LYR:2028",
+   "kind": "meteorShower",
+   "title": "Lyrids peak",
+   "summary": "Up to 18 an hour under a perfect dark sky, fewer in practice. Debris from comet C/1861 G1 Thatcher, hitting the atmosphere at 49 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-04-14T00:00:00Z",
+   "peak": "2028-04-22T12:00:00Z",
+   "end": "2028-04-30T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 271,
+   "radiantDecDeg": 34,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "3a64ffccf838"
+  },
+  {
+   "id": "shower:ETA:2028",
+   "kind": "meteorShower",
+   "title": "Eta Aquariids peak",
+   "summary": "Up to 50 an hour under a perfect dark sky, fewer in practice. Debris from Halley's comet, hitting the atmosphere at 66 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-04-19T00:00:00Z",
+   "peak": "2028-05-06T12:00:00Z",
+   "end": "2028-05-28T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 338,
+   "radiantDecDeg": -1,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "939d5fa735d3"
   },
   {
    "id": "eclipse:partial-lunar:2028-07-06",
@@ -2175,7 +1340,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "81bd40cd9eb5"
   },
   {
@@ -2213,8 +1378,332 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "582dbf87b169"
+  },
+  {
+   "id": "shower:SDA:2028",
+   "kind": "meteorShower",
+   "title": "Southern delta Aquariids peak",
+   "summary": "Up to 25 an hour under a perfect dark sky, fewer in practice. Debris from comet 96P/Machholz, hitting the atmosphere at 41 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-07-12T00:00:00Z",
+   "peak": "2028-07-30T12:00:00Z",
+   "end": "2028-08-23T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 340,
+   "radiantDecDeg": -16,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "492b7fa784e8"
+  },
+  {
+   "id": "shower:PER:2028",
+   "kind": "meteorShower",
+   "title": "Perseids peak",
+   "summary": "Up to 100 an hour under a perfect dark sky, fewer in practice. Debris from comet 109P/Swift-Tuttle, hitting the atmosphere at 59 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-07-17T00:00:00Z",
+   "peak": "2028-08-12T12:00:00Z",
+   "end": "2028-08-24T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 48,
+   "radiantDecDeg": 58,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "083ca830c3ef"
+  },
+  {
+   "id": "shower:DRA:2028",
+   "kind": "meteorShower",
+   "title": "Draconids peak",
+   "summary": "Up to 10 an hour under a perfect dark sky, fewer in practice. Debris from comet 21P/Giacobini-Zinner, hitting the atmosphere at 20 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-10-06T00:00:00Z",
+   "peak": "2028-10-08T12:00:00Z",
+   "end": "2028-10-10T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 262,
+   "radiantDecDeg": 54,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "bf45a1ffad45"
+  },
+  {
+   "id": "shower:STA:2028",
+   "kind": "meteorShower",
+   "title": "Southern Taurids peak",
+   "summary": "Up to 5 an hour under a perfect dark sky, fewer in practice. Debris from comet 2P/Encke, hitting the atmosphere at 27 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-09-10T00:00:00Z",
+   "peak": "2028-10-10T12:00:00Z",
+   "end": "2028-11-20T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 32,
+   "radiantDecDeg": 9,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "b5d86cb6df9a"
+  },
+  {
+   "id": "shower:ORI:2028",
+   "kind": "meteorShower",
+   "title": "Orionids peak",
+   "summary": "Up to 20 an hour under a perfect dark sky, fewer in practice. Debris from Halley's comet, hitting the atmosphere at 66 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-10-02T00:00:00Z",
+   "peak": "2028-10-21T12:00:00Z",
+   "end": "2028-11-07T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 95,
+   "radiantDecDeg": 16,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "ee3c6d7898e5"
+  },
+  {
+   "id": "shower:NTA:2028",
+   "kind": "meteorShower",
+   "title": "Northern Taurids peak",
+   "summary": "Up to 5 an hour under a perfect dark sky, fewer in practice. Debris from comet 2P/Encke, hitting the atmosphere at 29 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-10-20T00:00:00Z",
+   "peak": "2028-11-12T12:00:00Z",
+   "end": "2028-12-10T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 58,
+   "radiantDecDeg": 22,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "0e83a25696ec"
+  },
+  {
+   "id": "shower:LEO:2028",
+   "kind": "meteorShower",
+   "title": "Leonids peak",
+   "summary": "Up to 10 an hour under a perfect dark sky, fewer in practice. Debris from comet 55P/Tempel-Tuttle, hitting the atmosphere at 71 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-11-06T00:00:00Z",
+   "peak": "2028-11-17T12:00:00Z",
+   "end": "2028-11-30T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 152,
+   "radiantDecDeg": 22,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "de032bbd6720"
+  },
+  {
+   "id": "shower:GEM:2028",
+   "kind": "meteorShower",
+   "title": "Geminids peak",
+   "summary": "Up to 150 an hour under a perfect dark sky, fewer in practice. Debris from asteroid 3200 Phaethon, hitting the atmosphere at 35 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-12-04T00:00:00Z",
+   "peak": "2028-12-14T12:00:00Z",
+   "end": "2028-12-20T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 112,
+   "radiantDecDeg": 33,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "6856488bf07c"
+  },
+  {
+   "id": "shower:URS:2028",
+   "kind": "meteorShower",
+   "title": "Ursids peak",
+   "summary": "Up to 10 an hour under a perfect dark sky, fewer in practice. Debris from comet 8P/Tuttle, hitting the atmosphere at 33 km/s. Best after midnight when the radiant is high.",
+   "start": "2028-12-17T00:00:00Z",
+   "peak": "2028-12-22T12:00:00Z",
+   "end": "2028-12-26T23:59:00Z",
+   "dateOnly": true,
+   "needsDark": true,
+   "instrument": "nakedEye",
+   "radiantRaDeg": 217,
+   "radiantDecDeg": 76,
+   "magnitude": null,
+   "targetId": null,
+   "bodyIds": [],
+   "sourceName": "static (IAU MDC)",
+   "sourceUrl": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+   "sources": [
+    {
+     "name": "static (IAU MDC)",
+     "url": "https://www.ta3.sk/IAUC22DB/MDC2007/",
+     "fetched": "2027-01-02T13:39:27Z"
+    }
+   ],
+   "confidence": 0.9,
+   "status": "approved",
+   "review": {
+    "by": "pipeline",
+    "at": "2027-01-02T13:39:27Z",
+    "note": "auto-approved"
+   },
+   "firstSeen": "2027-01-02T13:39:27Z",
+   "lastSeen": "2027-01-02T13:39:27Z",
+   "contentHash": "7173f8913fb1"
   },
   {
    "id": "eclipse:total-lunar:2028-12-31",
@@ -2251,7 +1740,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "60c3a2ba6389"
   },
   {
@@ -2289,7 +1778,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "b392ede1ec86"
   },
   {
@@ -2327,7 +1816,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "c6906247b141"
   },
   {
@@ -2365,7 +1854,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "59fd4694a0f6"
   },
   {
@@ -2403,7 +1892,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "61cbe27718ae"
   },
   {
@@ -2441,7 +1930,7 @@
     "note": "auto-approved"
    },
    "firstSeen": "2026-10-05T20:49:05Z",
-   "lastSeen": "2026-10-07T13:36:56Z",
+   "lastSeen": "2027-01-02T13:39:57Z",
    "contentHash": "2b85ebefb57f"
   }
  ]
